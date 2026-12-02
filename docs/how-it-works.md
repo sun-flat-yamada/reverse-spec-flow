@@ -267,6 +267,7 @@ tier を撤去しても、**層（layer）＝何を書いた文書か**と**深�
 #       aspnet-webforms（ASP.NET Web Forms + C# / VB.NET のコードビハインド）
 #       php-procedural-mysql（手続き型 PHP + SQL 文字列 + MySQL 等）
 #       oracle-plsql（Oracle の PL/SQL のパッケージ・トリガー・表。アプリ側の Playbook と --playbook を並べて併用する）
+#       angular-typescript（TypeScript + Angular 2〜21 の SPA。Angular CLI / Nx。サーバー側の Playbook と併用できる）
 #       vb6（Visual Basic 6.0 のフォーム・モジュール + ADO / DAO。VBA から書き出したフォームを含む）
 ```
 
